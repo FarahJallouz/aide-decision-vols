@@ -1,0 +1,107 @@
+/* Feuille de style unique. Les couleurs viennent des variables définies dans ui/theme.py. */
+:root {color-scheme: light;}
+html {touch-action: manipulation;}
+.block-container {padding: 3.2rem 2.2rem 3rem; max-width: 1680px;}
+[data-testid="stHeader"] {background: transparent;}
+h2, h3 {text-wrap: balance;}
+[data-testid="stMain"] h2 {font-size: 1.3rem; padding: .6rem 0 .3rem;}
+[data-testid="stMain"] h3 {font-size: 1.05rem; padding: .5rem 0 .3rem;}
+[data-testid="stSidebar"] h2 {font-size: 1rem; padding: .2rem 0;}
+[data-testid="stCaptionContainer"], [data-testid="stCaptionContainer"] p,
+[data-testid="stRadio"] [data-testid="stCaptionContainer"] {color: var(--texte-2); opacity: 1;}
+[data-baseweb="tab"] p {font-size: .95rem; font-weight: 600;}
+[data-testid="stDataFrame"], .tbl, .kpi, .conf {font-variant-numeric: tabular-nums;}
+[data-testid="stMetric"] {background: var(--surface);}
+[data-testid="stMetricValue"] {font-size: 1.4rem;}
+a:focus-visible, button:focus-visible, [role="tab"]:focus-visible, .aide:focus-visible
+  {outline: 2px solid var(--bleu); outline-offset: 2px;}
+.sr {position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;}
+
+/* En-tête */
+.entete {display: flex; flex-wrap: wrap; gap: .6rem 1.2rem; align-items: center; justify-content: space-between;}
+.entete .projet {font-size: 1.3rem; font-weight: 700; letter-spacing: -.01em; line-height: 1.25;}
+.pastilles {display: flex; flex-wrap: wrap; gap: .45rem;}
+.pastille {border: 1px solid var(--bordure); background: var(--surface); border-radius: 999px;
+           padding: .28rem .8rem; font-size: .9rem; font-weight: 600; white-space: nowrap;}
+.pastille small {font-size: .82rem; color: var(--texte-2); font-weight: 400; margin-right: .35rem;}
+
+/* Verdict : la réponse en une phrase */
+.verdict {display: flex; gap: .85rem; border: 1px solid; border-radius: 12px; padding: .85rem 1.05rem; margin: .9rem 0 .8rem;}
+.verdict .titre {font-weight: 700; font-size: 1.1rem; line-height: 1.3;}
+.verdict .texte {font-size: .95rem; line-height: 1.5; margin-top: .15rem; overflow-wrap: anywhere;}
+.verdict ul {margin: .1rem 0 .3rem; padding-left: 1.2rem;}
+.verdict li {margin: 0; font-size: .95rem;}
+.ic {flex: 0 0 auto; width: 1.35rem; height: 1.35rem; border-radius: 50%; color: var(--fond); font-size: .85rem;
+     font-weight: 700; display: inline-flex; align-items: center; justify-content: center; line-height: 1;}
+.ic.ok {background: var(--vert-texte);} .ic.attention {background: var(--ambre-texte);}
+.ic.alerte {background: var(--corail-texte);} .ic.info {background: var(--bleu);}
+.verdict.ok {background: var(--vert-pale); border-color: var(--vert);} .verdict.ok .titre {color: var(--vert-texte);}
+.verdict.attention {background: var(--ambre-pale); border-color: var(--ambre);}
+.verdict.attention .titre {color: var(--ambre-texte);}
+.verdict.alerte {background: var(--corail-pale); border-color: var(--corail);}
+.verdict.alerte .titre {color: var(--corail-texte);}
+
+/* Indicateurs */
+.kpis {display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: .75rem; margin-bottom: .5rem;}
+.kpis.sept {grid-template-columns: repeat(7, minmax(0, 1fr));}   /* avec la carte « Risque évité » */
+.kpi {position: relative; background: var(--surface); border: 1px solid var(--bordure); border-radius: 12px;
+      padding: .75rem .9rem; box-shadow: 0 1px 2px var(--ombre); min-width: 0;}
+.kpi .lbl {font-size: .85rem; color: var(--texte-2); display: flex; justify-content: space-between; gap: .3rem;}
+.kpi .val {font-size: 1.55rem; font-weight: 700; line-height: 1.3; white-space: nowrap; letter-spacing: -.01em;}
+.kpi .val small {font-size: .85rem; font-weight: 500; color: var(--texte-2);}
+.kpi .ecart {font-size: .8rem; white-space: nowrap; letter-spacing: -.01em; font-weight: 600; color: var(--texte-2);}
+.ecart.pire, .pire {color: var(--corail-texte) !important;} .ecart.mieux, .mieux {color: var(--vert-texte) !important;}
+.aide {flex: 0 0 auto; width: 1.1rem; height: 1.1rem; border: 1px solid var(--gris); border-radius: 50%; font-size: .72rem;
+       line-height: 1; display: inline-flex; align-items: center; justify-content: center; cursor: help;}
+.aide .bulle {visibility: hidden; opacity: 0; position: absolute; z-index: 50; top: 2.1rem; left: 0; right: 0;
+              background: var(--fond); color: var(--texte); border: 1px solid var(--bordure); border-radius: 8px;
+              box-shadow: 0 6px 20px var(--ombre-forte); padding: .55rem .7rem; font-size: .84rem; line-height: 1.4;
+              text-align: left; transition: opacity .12s;}
+.aide:hover .bulle, .aide:focus .bulle {visibility: visible; opacity: 1;}
+@media (max-width: 1500px) {.kpi {padding: .65rem .65rem;} .kpi .val {font-size: 1.35rem;}}
+@media (max-width: 1420px) {.kpis.sept {grid-template-columns: repeat(4, minmax(0, 1fr));}}   /* 7 cartes : ~140 px min. */
+@media (max-width: 1150px) {.kpis, .kpis.sept {grid-template-columns: repeat(3, minmax(0, 1fr));}}
+@media (max-width: 640px) {.kpis, .kpis.sept {grid-template-columns: repeat(2, minmax(0, 1fr));}
+  .block-container {padding: 3.4rem 1rem 2rem;} .pastille {white-space: normal;}}
+
+/* Listes du panneau de droite : alertes et conformité */
+.conf {border: 1px solid var(--bordure); border-radius: 12px; background: var(--surface); padding: .1rem .9rem;}
+.conf .ligne {display: flex; gap: .7rem; padding: .65rem 0; border-top: 1px solid var(--bordure);}
+.conf .ligne:first-child {border-top: none;}
+.conf .t {font-weight: 600; font-size: .93rem; line-height: 1.35;}
+.conf .x {font-size: .88rem; color: var(--texte-2); line-height: 1.45; overflow-wrap: anywhere;}
+.marge {border: 1px solid var(--bordure); border-radius: 12px; background: var(--surface); padding: .6rem .9rem;
+        margin-top: .7rem; font-size: .9rem; color: var(--texte-2);}
+.marge b {color: var(--texte); font-size: 1.05rem;}
+
+/* Tableaux */
+.tbl, .conf {margin-bottom: .45rem;}
+.tbl {overflow-x: auto; border: 1px solid var(--bordure); border-radius: 12px;}
+.tbl table {border-collapse: collapse; width: 100%; font-size: .88rem; margin: 0;}
+.tbl th {text-align: left; font-weight: 600; color: var(--texte-2); background: var(--surface); padding: .5rem .5rem;
+         border: none; font-size: .82rem; vertical-align: bottom;}
+.tbl td {padding: .45rem .5rem; border: none; border-top: 1px solid var(--bordure); vertical-align: top;}
+.tbl .n {text-align: right;}
+.tbl td.n {white-space: nowrap;}
+.tbl .nw {white-space: nowrap;}
+.tbl td small {display: block; font-size: .8rem; color: var(--texte-2);}
+.tbl tr.actif td {background: var(--ciel-pale);}
+
+/* Divers */
+.marge, .poids {margin-bottom: .6rem;}
+[data-testid="stRadio"] label > div:first-child {box-shadow: 0 0 0 1px var(--gris);}
+[data-testid="stSidebar"] [data-testid="stCheckbox"] label > div:first-child {box-shadow: 0 0 0 1px var(--gris); border-radius: 999px;}
+.role {color: var(--texte-2); font-size: .93rem; margin: 0 0 .6rem;}
+.poids {display: grid; grid-template-columns: 1fr auto; gap: .15rem .6rem; font-size: .85rem; color: var(--texte-2);}
+.poids b {color: var(--texte); font-variant-numeric: tabular-nums; text-align: right;}
+.poids .barre {grid-column: 1 / 3; height: 4px; border-radius: 2px; background: var(--bordure); margin-bottom: .3rem;}
+.poids .barre i {display: block; height: 100%; border-radius: 2px; background: var(--bleu);}
+.puce {display: flex; align-items: center; gap: .55rem; font-size: .9rem; margin: .3rem 0;}
+.forme {width: 14px; height: 14px; flex: 0 0 auto;}
+.forme.dot {border-radius: 50%;}
+.forme.diamond {clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);}
+.forme.triangle {clip-path: polygon(50% 0, 100% 100%, 0 100%);}
+.forme.hexagon {clip-path: polygon(25% 5%, 75% 5%, 100% 50%, 75% 95%, 25% 95%, 0 50%);}
+.forme.star {clip-path: polygon(50% 0, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);}
+.forme.bord {border-radius: 50%; border: 3px solid;}
+.forme.bord.bleu {border-color: var(--bleu);} .forme.bord.corail {border-color: var(--corail);}

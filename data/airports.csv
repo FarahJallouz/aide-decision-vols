@@ -1,0 +1,7 @@
+icao,iata,name,country,lat,lon,elevation_ft,longest_runway_m,role,source
+DTMB,MIR,Monastir Habib Bourguiba International Airport,TN,35.7581,10.7547,9,2950,degagement,reel:OurAirports
+DTTA,TUN,Tunis Carthage International Airport,TN,36.851,10.2272,22,3200,principal,reel:OurAirports
+LFPG,CDG,Charles de Gaulle International Airport,FR,49.00896,2.55412,392,4215,principal,reel:OurAirports
+LFPO,ORY,Paris-Orly Airport,FR,48.7295,2.35896,291,3650,degagement,reel:OurAirports
+LIRF,FCO,Rome–Fiumicino Leonardo da Vinci International Airport,IT,41.80453,12.252,13,3902,principal,reel:OurAirports
+LIRN,NAP,Naples International Airport,IT,40.886,14.2908,294,2628,degagement,reel:OurAirports

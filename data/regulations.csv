@@ -1,0 +1,11 @@
+id,scope,kind,fl_min,fl_max,valid_from,valid_to,text,source_ref,subject_type,subject_id,applies_to,source
+REG_SEMI,internationale,SEMICIRCULAIRE,,,2026-01-01T00:00:00,2027-12-31T23:59:00,"Niveaux impairs pour une route vers l'est (000-179), pairs vers l'ouest (180-359).","OACI Annexe 2, appendice 3 (cadre reel, application simplifiee)",,,A320;A333,reel:cadre OACI
+REG_R_COR,espace aerien,FERMETURE,0.0,999.0,2026-12-03T00:00:00,2026-12-03T23:59:00,Zone restreinte ouest Corse activée : traversée interdite à tous les niveaux.,simule,AirspaceZone,R_COR,A320;A333,simule
+REG_FRA_S_HAUT,locale,BANDE_INTERDITE,360.0,999.0,2026-12-03T00:00:00,2026-12-03T23:59:00,Régulation de capacité : FL360 et au-dessus fermés sur la France sud.,simule,AirspaceZone,Z_FRA_S,A320;A333,simule
+REG_RVSM,internationale,RVSM,,,2026-01-01T00:00:00,2027-12-31T23:59:00,"Entre FL290 et FL410, niveaux espacés de 1 000 ft (séparation verticale réduite).","OACI, RVSM (cadre reel, application simplifiee)",,,A320;A333,reel:cadre OACI
+REG_DTMB_GROS,locale,AIRPORT_BAN,,,2026-01-01T00:00:00,2027-12-31T23:59:00,Monastir : gros-porteurs non admis (aire de stationnement insuffisante).,simule,Airport,DTMB,A333,simule
+REG_MED_GROS,espace aerien,BANDE_INTERDITE,380.0,999.0,2026-01-01T00:00:00,2027-12-31T23:59:00,Méditerranée ouest : FL380 et au-dessus interdits aux gros-porteurs.,simule,AirspaceZone,Z_MED,A333,simule
+REG_LFPG_FERME,locale,AIRPORT_BAN,,,2026-12-05T21:00:00,2026-12-06T06:00:00,"Paris-CDG fermé pour travaux de nuit, de 21 h à 6 h.",simule,Airport,LFPG,A320;A333,simule
+REG_LFPO_NUIT,locale,AIRPORT_BAN,,,2026-12-05T23:30:00,2026-12-06T05:00:00,Paris-Orly : couvre-feu de 23 h 30 à 5 h.,simule,Airport,LFPO,A320;A333,simule
+REG_DTMB_NUIT,locale,AIRPORT_BAN,,,2026-12-05T21:00:00,2026-12-06T05:00:00,"Monastir fermé la nuit, de 21 h à 5 h.",simule,Airport,DTMB,A320;A333,simule
+REG_TYR_MIL,espace aerien,BANDE_INTERDITE,350.0,999.0,2026-12-05T18:00:00,2026-12-06T02:00:00,Exercice militaire en mer Tyrrhénienne : FL350 et au-dessus interdits.,simule,AirspaceZone,Z_TYR,A320;A333,simule

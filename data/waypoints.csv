@@ -1,0 +1,19 @@
+id,name,kind,lat,lon,country,source
+ALG,Alghero,VORTAC,40.6281,8.24389,IT,reel:OurAirports
+AMB,Amboise,VOR-DME,47.4289,1.06444,FR,reel:OurAirports
+ANB,Annaba,VOR-DME,36.8167,7.8,DZ,reel:OurAirports
+BTA,Bastia,VOR-DME,42.5736,9.47483,FR,reel:OurAirports
+CAR,Carbonara,VOR-DME,39.1114,9.50806,IT,reel:OurAirports
+CSL,Caselle,VOR-DME,45.2197,7.64957,IT,reel:OurAirports
+EPL,Epinal,VOR,48.3178,6.05942,FR,reel:OurAirports
+FJR,Mediterranee,VOR-DME,43.5784,3.97472,FR,reel:OurAirports
+GEN,Genova,VOR-DME,44.4244,9.08208,IT,reel:OurAirports
+GVA,Geneva Cointrin,VOR-DME,46.2539,6.13222,CH,reel:OurAirports
+KLO,Kloten,VOR-DME,47.4571,8.54558,CH,reel:OurAirports
+MBY,Moulins/Montbeugny,VOR,46.5413,3.49956,FR,reel:OurAirports
+PAN,Pantelleria,VOR-DME,36.8142,11.9652,IT,reel:OurAirports
+PRS,Raisi,VOR-DME,38.1721,13.08,IT,reel:OurAirports
+RIM,Rimini,VORTAC,44.0152,12.6166,IT,reel:OurAirports
+SFC,Saint Flour/Coltines,VOR,45.0665,2.99075,FR,reel:OurAirports
+STP,St.tTopez,VOR-DME,43.2195,6.60181,FR,reel:OurAirports
+VIL,Villafranca,VORTAC,45.4079,10.9062,IT,reel:OurAirports

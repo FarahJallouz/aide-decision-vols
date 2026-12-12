@@ -1,0 +1,4 @@
+id,name,kind,dep,arr,distance_nm,source
+REF_DTTA_LFPG,Référence DTTA-LFPG,reference,DTTA,LFPG,823.1,simule:plus_courte_distance
+REF_DTTA_LIRF,Référence DTTA-LIRF,reference,DTTA,LIRF,344.5,simule:plus_courte_distance
+REF_LIRF_LFPG,Référence LIRF-LFPG,reference,LIRF,LFPG,595.6,simule:plus_courte_distance

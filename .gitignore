@@ -1,0 +1,11 @@
+# Secrets : ne jamais publier
+.env
+.streamlit/secrets.toml
+
+# Données brutes (src/download_raw.py les retélécharge)
+data/raw/
+
+# Fichiers générés
+__pycache__/
+.pytest_cache/
+.venv/

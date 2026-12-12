@@ -1,0 +1,8 @@
+id,name,kind,fl_lower,fl_upper,capacity_per_h,polygon,source
+Z_TUN,Tunisie nord (simulée),FIR,0,999,60,"[[35.0, 7.0], [35.0, 12.5], [38.5, 12.5], [38.5, 7.0]]",simule
+Z_MED,Méditerranée ouest (simulée),FIR,0,999,20,"[[38.5, 6.0], [38.5, 10.5], [43.5, 10.5], [43.5, 6.0]]",simule
+Z_TYR,Tyrrhénienne (simulée),FIR,0,999,25,"[[38.5, 10.5], [38.5, 15.0], [43.5, 15.0], [43.5, 10.5]]",simule
+Z_ITA_N,Italie nord (simulée),FIR,0,999,35,"[[43.5, 8.0], [43.5, 14.0], [47.0, 14.0], [47.0, 8.0]]",simule
+Z_FRA_S,France sud (simulée),FIR,0,999,40,"[[43.5, 0.0], [43.5, 8.0], [46.5, 8.0], [46.5, 0.0]]",simule
+Z_FRA_N,France nord (simulée),FIR,0,999,50,"[[46.5, 0.0], [46.5, 8.5], [50.0, 8.5], [50.0, 0.0]]",simule
+R_COR,Zone restreinte ouest Corse (simulée),RESTREINTE,0,999,0,"[[41.5, 6.0], [41.5, 8.3], [43.0, 8.3], [43.0, 6.0]]",simule

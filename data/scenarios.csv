@@ -1,0 +1,6 @@
+id,label,t,description
+NOMINAL,Nominal,2026-12-01T08:00:00,"Aucune météo significative, aucune zone activée."
+ORAGE,Orage,2026-12-02T08:00:00,"Cumulonimbus en mer Tyrrhénienne (FL000-380), turbulence au-dessus, courant-jet de nord-ouest sur le sud-est de la France et turbulence légère dessous."
+FERMETURE,Fermeture,2026-12-03T08:00:00,Zone restreinte activée à l'ouest de la Corse ; niveaux hauts régulés sur le sud de la France.
+INFAISABLE,Orage sur Rome,2026-12-04T08:00:00,Orage sur la région de Rome à tous les niveaux : Fiumicino inaccessible.
+NUIT,Nuit,2026-12-05T21:30:00,"Paris-CDG fermé pour la nuit, couvre-feu à Orly à 23 h 30, Monastir fermé, exercice militaire en mer Tyrrhénienne au-dessus de FL350."

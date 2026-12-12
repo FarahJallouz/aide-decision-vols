@@ -1,0 +1,13 @@
+﻿vol,scenario,noeuds,arcs,arcs_interdits,route,niveaux,carburant_kg,duree_min,turbulence_min,co2_kg,retard_min,risque,autonomie_ok,trois_methodes_egales,pl_entier,dualite_ok,causes,taille_coupe
+Tunis–Paris,FERMETURE,69,781,335,DTTA > CAR > BTA > CSL > GVA > LFPG,340/340/340/340/340,5429.6,110.79,0.0,17157.0,10.8,0.0,True,True,True,True,,
+Tunis–Paris,INFAISABLE,74,1116,0,DTTA > CAR > ALG > STP > GVA > LFPG,380/380/380/380/380,5232.5,110.38,0.0,16535.0,10.4,0.0,True,True,True,True,,
+Tunis–Paris,NOMINAL,74,1116,0,DTTA > CAR > ALG > STP > GVA > LFPG,380/380/380/380/380,5232.5,110.38,0.0,16535.0,0.0,0.0,True,True,True,True,,
+Tunis–Paris,ORAGE,74,1076,40,DTTA > CAR > ALG > STP > GVA > LFPG,340/340/340/320/320,5429.7,108.88,0.0,17158.0,8.9,0.0,True,True,True,True,,
+Tunis–Rome,FERMETURE,69,816,330,DTTA > CAR > LIRF,390/390,2533.4,46.2,0.0,8005.0,11.2,0.0,True,True,True,True,,
+Tunis–Rome,INFAISABLE,74,1076,70,INFAISABLE,,,,,,,,,,,,W_CB_ROME,70.0
+Tunis–Rome,NOMINAL,74,1146,0,DTTA > CAR > LIRF,390/390,2533.4,46.2,0.0,8005.0,0.0,0.0,True,True,True,True,,
+Tunis–Rome,ORAGE,74,1106,40,DTTA > PRS > LIRF,390/390,2724.8,50.79,0.0,8611.0,15.8,0.0,True,True,True,True,,
+Rome–Paris,FERMETURE,69,793,335,LIRF > GEN > GVA > LFPG,340/340/340,4028.6,79.13,0.0,12730.0,9.1,0.0,True,True,True,True,,
+Rome–Paris,INFAISABLE,74,1100,28,INFAISABLE,,,,,,,,,,,,W_CB_ROME,28.0
+Rome–Paris,NOMINAL,74,1128,0,LIRF > GEN > GVA > LFPG,380/380/380,3949.1,79.87,0.0,12479.0,0.0,0.0,True,True,True,True,,
+Rome–Paris,ORAGE,74,1084,44,LIRF > GEN > GVA > LFPG,320/320/320,4091.6,78.42,0.0,12929.0,8.4,0.0,True,True,True,True,,

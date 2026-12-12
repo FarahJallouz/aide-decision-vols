@@ -1,0 +1,93 @@
+Source des données : Neo4j
+
+1. Scénarios
+         vol   scenario                               route             niveaux  carburant_kg  duree_min  retard_min  risque  turbulence_min
+Tunis–Paris  FERMETURE DTTA > CAR > BTA > CSL > GVA > LFPG 340/340/340/340/340        5429.6     110.79        10.8     0.0             0.0
+Tunis–Paris INFAISABLE DTTA > CAR > ALG > STP > GVA > LFPG 380/380/380/380/380        5232.5     110.38        10.4     0.0             0.0
+Tunis–Paris    NOMINAL DTTA > CAR > ALG > STP > GVA > LFPG 380/380/380/380/380        5232.5     110.38         0.0     0.0             0.0
+Tunis–Paris      ORAGE DTTA > CAR > ALG > STP > GVA > LFPG 340/340/340/320/320        5429.7     108.88         8.9     0.0             0.0
+ Tunis–Rome  FERMETURE                   DTTA > CAR > LIRF             390/390        2533.4      46.20        11.2     0.0             0.0
+ Tunis–Rome INFAISABLE                          INFAISABLE                 NaN           NaN        NaN         NaN     NaN             NaN
+ Tunis–Rome    NOMINAL                   DTTA > CAR > LIRF             390/390        2533.4      46.20         0.0     0.0             0.0
+ Tunis–Rome      ORAGE                   DTTA > PRS > LIRF             390/390        2724.8      50.79        15.8     0.0             0.0
+ Rome–Paris  FERMETURE             LIRF > GEN > GVA > LFPG         340/340/340        4028.6      79.13         9.1     0.0             0.0
+ Rome–Paris INFAISABLE                          INFAISABLE                 NaN           NaN        NaN         NaN     NaN             NaN
+ Rome–Paris    NOMINAL             LIRF > GEN > GVA > LFPG         380/380/380        3949.1      79.87         0.0     0.0             0.0
+ Rome–Paris      ORAGE             LIRF > GEN > GVA > LFPG         320/320/320        4091.6      78.42         8.4     0.0             0.0
+
+Contrôles sur 10 vols faisables : trois méthodes égales = True, PL entier = True, dualité = True, autonomie = True
+       vol   scenario    causes  taille_coupe
+Tunis–Rome INFAISABLE W_CB_ROME          70.0
+Rome–Paris INFAISABLE W_CB_ROME          28.0
+
+2. Front de Pareto exact (carburant, risque), Tunis–Rome sous orage
+  carburant_kg  risque  trouve_par_somme_ponderee
+       2533.4   0.533                       True
+       2724.8   0.000                       True
+
+2 bis. Même front si l'orage est traversable (il ne coûte que du risque)
+  carburant_kg  risque  trouve_par_somme_ponderee
+       2533.4   0.533                       True
+       2724.8   0.000                       True
+Relaxation linéaire à mi-risque : 2629 kg, risque 0.27, fractionnaire
+
+5. Confort, Tunis–Paris sous orage : changements de solution selon le poids
+  poids_confort             niveaux                               route  carburant_kg  duree_min  turbulence_min
+         0.000 360/360/360/340/340 DTTA > CAR > ALG > STP > GVA > LFPG        5346.9      109.9            35.1
+         0.025 340/340/340/320/320 DTTA > CAR > ALG > STP > GVA > LFPG        5429.7      108.9             0.0
+         1.000 320/320/320/320/320 DTTA > ANB > ALG > STP > GVA > LFPG        6059.6      121.3             0.0
+
+   Front exact (carburant, turbulence)
+  carburant_kg  duree_min  turbulence_min             niveaux  somme_ponderee
+       5346.9      109.9            35.1 360/360/360/340/340            True
+       5381.6      109.6            21.9 360/360/360/320/340           False
+       5426.0      109.1            13.1 340/340/340/340/320           False
+       5429.7      108.9             0.0 340/340/340/320/320            True
+
+3a. Poids du risque (changements de solution)
+  poids_risque             route niveaux  carburant_kg  duree_min  risque
+         0.00 DTTA > CAR > LIRF 390/390          2533       46.2   0.533
+         0.05 DTTA > PRS > LIRF 390/390          2725       50.8   0.000
+         1.00 DTTA > PRS > LIRF 330/330          2766       50.1   0.000
+
+3b. Intensité du vent, Tunis–Paris
+  vent_kt                               route             niveaux  carburant_kg  duree_min
+       0 DTTA > CAR > ALG > STP > GVA > LFPG 380/380/380/380/380          5233      110.4
+       5 DTTA > CAR > ALG > STP > GVA > LFPG 380/380/380/380/380          5248      110.8
+      10 DTTA > CAR > ALG > STP > GVA > LFPG 380/380/380/380/380          5264      111.1
+      15 DTTA > CAR > ALG > STP > GVA > LFPG 380/380/380/380/380          5281      111.5
+      20 DTTA > CAR > ALG > STP > GVA > LFPG 380/380/380/380/380          5297      111.9
+      25 DTTA > CAR > ALG > STP > GVA > LFPG 380/380/380/380/380          5314      112.3
+      30 DTTA > CAR > ALG > STP > GVA > LFPG 340/340/340/320/320          5430      108.9
+      35 DTTA > CAR > ALG > STP > GVA > LFPG 340/340/340/320/320          5430      108.9
+      40 DTTA > CAR > ALG > STP > GVA > LFPG 340/340/340/320/320          5430      108.9
+      45 DTTA > CAR > ALG > STP > GVA > LFPG 340/340/340/320/320          5430      108.9
+      50 DTTA > CAR > ALG > STP > GVA > LFPG 340/340/340/320/320          5430      108.9
+
+3c. Sommet de l'orage, Tunis–Rome (risque ignoré : λ₃ = 0)
+  sommet_fl             route niveaux  carburant_kg  duree_min  risque
+       320 DTTA > CAR > LIRF 390/390          2533       46.2    0.53
+       340 DTTA > CAR > LIRF 390/390          2533       46.2    0.53
+       360 DTTA > CAR > LIRF 390/390          2533       46.2    0.53
+       380 DTTA > CAR > LIRF 390/390          2533       46.2    0.53
+       400 DTTA > PRS > LIRF 390/390          2725       50.8    0.00
+
+3d. Erreur de ±10 % par niveau sur le débit (180 tirages) : même route dans 97% des cas, mêmes niveaux dans 29%
+                        meme_route  memes_niveaux  ecart_moyen_pct  ecart_type_pct
+vol         scenario                                                             
+Rome–Paris  FERMETURE        0.95           0.25            -4.19            2.79
+            NOMINAL          1.00           0.20            -4.13            2.79
+            ORAGE            0.80           0.65            -4.74            3.23
+Tunis–Paris FERMETURE        1.00           0.25            -4.37            2.74
+            NOMINAL          1.00           0.25            -3.93            2.98
+            ORAGE            1.00           0.20            -4.25            3.46
+Tunis–Rome  FERMETURE        1.00           0.25            -4.55            2.69
+            NOMINAL          1.00           0.25            -4.55            2.69
+            ORAGE            1.00           0.30            -4.51            2.76
+
+4. Capacité de l'espace aérien (flot maximum, scénario nominal)
+   Tunis–Paris : 20 vols/h, coupe minimale = ['Z_MED']
+   Tunis–Rome : 25 vols/h, coupe minimale = ['Z_TYR']
+   Rome–Paris : 25 vols/h, coupe minimale = ['Z_TYR']
+
+Fichiers écrits dans results/

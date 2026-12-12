@@ -1,0 +1,24 @@
+# Thème clair unique du tableau de bord. Ces valeurs reprennent la palette de ui/theme.py.
+[theme]
+base = "light"
+primaryColor = "#2468C8"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F6F8FA"
+textColor = "#16202E"
+borderColor = "#DFE5EC"
+baseRadius = "8px"
+showWidgetBorder = true
+baseFontSize = 15
+# Inter (Google Fonts) ; sans connexion, la police du système prend le relais.
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap, 'Segoe UI', sans-serif"
+
+[theme.sidebar]
+backgroundColor = "#F6F8FA"
+secondaryBackgroundColor = "#FFFFFF"
+
+[client]
+toolbarMode = "minimal"              # masque le menu (donc le choix du thème) et le bouton Deploy
+showErrorDetails = "none"            # aucune trace technique à l'écran (elle reste dans la console)
+
+[browser]
+gatherUsageStats = false

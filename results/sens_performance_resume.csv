@@ -1,0 +1,10 @@
+﻿vol,scenario,meme_route,memes_niveaux,ecart_moyen_pct,ecart_type_pct
+Rome–Paris,FERMETURE,0.95,0.25,-4.19,2.79
+Rome–Paris,NOMINAL,1.0,0.2,-4.13,2.79
+Rome–Paris,ORAGE,0.8,0.65,-4.74,3.23
+Tunis–Paris,FERMETURE,1.0,0.25,-4.37,2.74
+Tunis–Paris,NOMINAL,1.0,0.25,-3.93,2.98
+Tunis–Paris,ORAGE,1.0,0.2,-4.25,3.46
+Tunis–Rome,FERMETURE,1.0,0.25,-4.55,2.69
+Tunis–Rome,NOMINAL,1.0,0.25,-4.55,2.69
+Tunis–Rome,ORAGE,1.0,0.3,-4.51,2.76
