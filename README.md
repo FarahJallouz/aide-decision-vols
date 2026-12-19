@@ -1,5 +1,7 @@
 # Aide à la décision pour la gestion de vols
 
+**Tableau de bord en ligne : https://aide-decision-vols.streamlit.app**
+
 Graphe de connaissances Neo4j et plus court chemin multi-objectif, pour un Airbus A320 sur le réseau
 Tunis – Paris – Rome. Projet de recherche opérationnelle, ESSAI, 2026–2027. Farah Jallouz.
 
